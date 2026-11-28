@@ -1,0 +1,27 @@
+
+# Research data
+*.h5ad
+*.h5
+*.npy
+*.npz
+*.pkl
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.torch
+*.ckpt
+*.safetensors
+
+# Training logs and profiling
+*.out
+*.err
+trace.json
+gpu_util.csv
+wandb/
+
+# Python and credentials
+__pycache__/
+*.pyc
+.env
+.venv/
